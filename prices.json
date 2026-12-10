@@ -1,51 +1,51 @@
 {
-  "updatedAt": "2026-12-09T12:35:55.181Z",
+  "updatedAt": "2026-12-10T15:14:20.258Z",
   "source": "https://webgia.com/gia-xang-dau/petrolimex/",
   "unit": "dong/lit",
   "vung": 1,
-  "hieuLuc": "2026-12-04 08:55",
+  "hieuLuc": "2026-12-10 22:14",
   "gia": {
+    "E10 RON95-III": 18730,
+    "E5 RON92-II": 17920,
+    "DO 0,001S-V": 25900,
+    "DO 0,05S-II": 23800
+  },
+  "truoc": {
     "E10 RON95-III": 18580,
     "E5 RON92-II": 17840,
     "DO 0,001S-V": 26880,
     "DO 0,05S-II": 24780
   },
-  "truoc": {
-    "E10 RON95-III": 19050,
-    "E5 RON92-II": 18390,
-    "DO 0,001S-V": 27060,
-    "DO 0,05S-II": 24960
-  },
   "items": [
     {
       "name": "Xăng E10 RON 95 mức 5",
-      "vung1": 20880,
-      "vung2": 21290
+      "vung1": 21030,
+      "vung2": 21450
     },
     {
       "name": "Xăng E10 RON 95 mức 3",
-      "vung1": 18580,
-      "vung2": 18950
+      "vung1": 18730,
+      "vung2": 19100
     },
     {
       "name": "Xăng E5 RON 92 mức 2",
-      "vung1": 17840,
-      "vung2": 18190
+      "vung1": 17920,
+      "vung2": 18270
     },
     {
       "name": "Dầu DO 0,001S mức 5",
-      "vung1": 26880,
-      "vung2": 27410
+      "vung1": 25900,
+      "vung2": 26410
     },
     {
       "name": "Dầu DO 0,05S mức 2",
-      "vung1": 24780,
-      "vung2": 25270
+      "vung1": 23800,
+      "vung2": 24270
     },
     {
       "name": "Dầu hỏa 2-K",
-      "vung1": 24300,
-      "vung2": 24780
+      "vung1": 23440,
+      "vung2": 23900
     }
   ]
 }
